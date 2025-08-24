@@ -1,0 +1,166 @@
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+* {
+    margin:0;
+    padding:0;
+}
+
+body {
+    font-family: sans-serif;
+    background-color: rgba(0, 0, 0, 0.959);
+      min-height: 100vh;
+        display: grid;
+    place-content: center;
+    margin: 1rem;
+    line-height: 1.7;
+
+        
+}
+
+
+.container-2 {
+  height: 380px;
+  width: 340px;
+background-color:  rgb(20, 20, 26);
+padding: 20px;
+font-size: 20px;
+border-radius: 2rem;
+box-shadow: 2px 2px 10px rgba(153, 138, 138, 0.2);
+padding-top:4rem ;
+padding-bottom: 2rem;
+display: grid;
+gap: 1px;
+}
+
+@media (min-width: 600px) {
+    .container-2 {
+        margin: auto;
+    }
+}
+
+.content-2 {
+   align-items: center;
+   text-align:center;
+   font-size: 14px;
+   display: grid;
+gap: 3px;
+}
+
+.header {
+    margin-top: -40px;
+    font-size: 28px;
+    font-weight: 700;
+    color: white;
+}
+
+.paragraph {
+     margin-top: -10px;
+     font-size: 14px;
+     color: rgba(255, 255, 255, 0.595);
+} 
+
+
+.second-icon {
+    text-align:center;
+    margin-bottom: 20px;
+}
+
+
+.selected {
+    border: 2px;
+    border-radius:10px;
+   width: 50%;
+   margin: auto;
+    background-color:  rgb(20, 20, 26);
+    box-shadow: 2px 2px 10px rgba(143, 128, 128, 0.1);
+    margin-top:-60px;
+    
+}
+
+.p1 {
+
+       color: rgba(243, 69, 5, 0.582);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+a {
+    text-decoration: none;
+    color: white;
+}
+.circle {
+    cursor:pointer;
+    padding: 0.75em 1.5em;
+    text-decoration: none;
+    border:0;
+    display:inline-flex;
+    justify-content: center;
+    gap:0.5rem;
+    color: rgba(12, 12, 12, 0.849);
+    align-items:center;
+    font-weight:bolder;
+    font-size:0.925rem;
+    border-radius:50%;
+    position: center;
+    align-content: center;
+background-color: rgb(255, 136, 0);
+     margin-top:4rem;
+    display: grid;
+    
+}
+
+.circle {
+    font: inherit;
+}
+
+
+
+.circle:is(:hover,
+ :focus-visible) {
+    background-color:rgb(255, 136, 0);
+
+}
+
+
+
+
+.circle:is(:visited,
+ :focus-visible) {
+    background-color:white;
+
+}
+
+
+.circle {
+    border:1px;
+    border-radius: 50%;
+    background-color: rgb(20, 20, 26);
+display: flex;
+justify-content: center;
+align-items: center;
+  margin-top:2rem;
+  width: 40px;
+  height: 40px;
+  color: white;
+  box-shadow: 2px 2px 10px rgba(88, 71, 71, 0.5); ;
+}
+
